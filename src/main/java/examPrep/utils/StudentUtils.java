@@ -955,38 +955,38 @@ public class StudentUtils {
     //recap2
     //dynamic Window
     //Write this down!!!!
-    public static int longestYearWindow(
-            Student[] students, int year) {
-
-        int start = 0;
-        int end = 1;
-
-        int longestSubstring = 0;
-        int longestStartPos = 0;
-        int longestEndPos = 0;
-
-        while (end < students.length) {
-            for (int i = start; i < end; i++) {
-                if (students[end].getYear() == students[start].getYear()) {
-                    int currentLength = end - start;
-                    if (currentLength > longestSubstring) {
-                        longestStartPos = start;
-                        longestEndPos = end;
-                        longestSubstring = currentLength;
-                    }
-                    start = i + 1;
-
-                    break;
-                }
-            }
-            end++;
-        }
-        if (start == 0) {
-            return students;
-        }
-        return text.substring(longestStartPos, longestEndPos);
-
-    }
+//    public static int longestYearWindow(
+//            Student[] students, int year) {
+//
+//        int start = 0;
+//        int end = 1;
+//
+//        int longestSubstring = 0;
+//        int longestStartPos = 0;
+//        int longestEndPos = 0;
+//
+//        while (end < students.length) {
+//            for (int i = start; i < end; i++) {
+//                if (students[end].getYear() == students[start].getYear()) {
+//                    int currentLength = end - start;
+//                    if (currentLength > longestSubstring) {
+//                        longestStartPos = start;
+//                        longestEndPos = end;
+//                        longestSubstring = currentLength;
+//                    }
+//                    start = i + 1;
+//
+//                    break;
+//                }
+//            }
+//            end++;
+//        }
+//        if (start == 0) {
+//            return students;
+//        }
+//        return text.substring(longestStartPos, longestEndPos);
+//
+//    }
 
     //recap2
     //sliding window2

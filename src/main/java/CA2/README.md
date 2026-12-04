@@ -22,7 +22,11 @@ https://www.puppygraph.com/blog/breadth-first-search
 https://www.w3schools.com/dsa/dsa_algo_graphs_traversal.php
 
 AI:
+
 Copilot: Used to make the code
+
 ChatGPT: Used to make the diagrams
+
 Copilot: used to make teh GIF
+
 Copilot: used to explain the code
